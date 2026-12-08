@@ -74,7 +74,7 @@ test-webhook.js             # Sends a signed mock webhook for local testing
 npm install
 ```
 
-Create a `.env` file (see `.env.example` for the required variables — MongoDB URI, Redis URL, Razorpay test API keys, and a webhook secret you choose yourself).
+Create a `.env` file (see `.env.example` for the required variables — MongoDB URI, Redis URL, Razorpay test API keys, and a webhook secret).
 
 Run the server and worker in separate terminals:
 ```bash

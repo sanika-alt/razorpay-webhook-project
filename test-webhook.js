@@ -11,7 +11,7 @@ require('dotenv').config();
 const crypto = require('crypto');
 const http = require('http');
 
-const FIXED_PAYMENT_ID = 'pay_test_idempotency_check_001';
+const FIXED_PAYMENT_ID = 'pay_test_0010';
 
 const payload = {
   entity: 'event',
@@ -57,7 +57,7 @@ const req = http.request(options, (res) => {
   res.on('data', (chunk) => console.log(`Response body: ${chunk}`));
 });
 
-req.on('error', (error) => console.error('Request failed:', error.message));
+req.on('error', (error) => console.error('Request failed:', error));
 
 req.write(body);
 req.end();

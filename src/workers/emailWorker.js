@@ -13,7 +13,7 @@ const connection = new IORedis(process.env.REDIS_URL, {
 // this is how the worker knows which Redis queue to consume from.
 const emailWorker = new Worker(
   'emailQueue',
-  async (job) => {
+      async (job) => {
     // Simulated send -- in production this would call a real email
     // service (SendGrid, Nodemailer, etc.) using job.data.
     console.log('Sending email for order...', job.data);
